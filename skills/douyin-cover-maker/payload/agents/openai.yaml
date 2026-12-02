@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音视频封面设计师"
+  short_description: "短标题、视觉焦点与手机可读的抖音封面"
+  default_prompt: "请用 $douyin-cover-maker 为我的抖音视频设计封面，先给标题、构图与画幅建议。"

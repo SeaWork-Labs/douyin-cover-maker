@@ -1,0 +1,14 @@
+{
+  "case": {
+    "sha256": "ce88add2585c9661770d810b1d0f453e30ba43d218f77b3df8c2a2cb05050100",
+    "bytes": 306738,
+    "width": 1086,
+    "height": 1448,
+    "source": "Codex built-in image_gen developer demonstration; not production platform resource validation"
+  },
+  "logo": {
+    "sha256": "36b0889fa725f6e3bf564e1d29ce3af2b6d5cf86ab50849b81e8e302e02a9c2b",
+    "width": 512,
+    "height": 512
+  }
+}
